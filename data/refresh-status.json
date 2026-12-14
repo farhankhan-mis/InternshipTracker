@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-13T02:56:33.639Z",
-  "run_date": "2026-12-13",
+  "last_run": "2026-12-14T02:30:03.362Z",
+  "run_date": "2026-12-14",
   "boards": 103,
   "boards_failed": [],
-  "postings_read": 21132,
+  "postings_read": 21120,
   "skipped": {
-    "notEarlyCareer": 20040,
+    "notEarlyCareer": 20029,
     "outsideUS": 139,
-    "unclearLocation": 39,
+    "unclearLocation": 38,
     "deadlinePassed": 0,
     "insecureUrl": 0
   },
