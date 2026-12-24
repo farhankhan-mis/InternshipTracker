@@ -1,23 +1,23 @@
 {
-  "last_run": "2026-12-23T17:55:05.460Z",
-  "run_date": "2026-12-23",
+  "last_run": "2026-12-24T17:45:45.698Z",
+  "run_date": "2026-12-24",
   "boards": 103,
   "boards_failed": [],
-  "postings_read": 21042,
+  "postings_read": 21043,
   "skipped": {
-    "notEarlyCareer": 20034,
-    "outsideUS": 133,
+    "notEarlyCareer": 20038,
+    "outsideUS": 136,
     "unclearLocation": 39,
     "deadlinePassed": 0,
     "insecureUrl": 0
   },
-  "added": 5,
-  "reverified": 851,
-  "reopened": 0,
-  "closed": 11,
+  "added": 1,
+  "reverified": 848,
+  "reopened": 1,
+  "closed": 8,
   "pruned": 0,
   "outOfScope": 0,
-  "active_total": 882,
-  "active_from_feeds": 856,
-  "records_total": 1405
+  "active_total": 876,
+  "active_from_feeds": 850,
+  "records_total": 1406
 }
